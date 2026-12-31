@@ -3,6 +3,8 @@
 Leviävätkö myöhästymiset Oulun asemalla junasta toiseen, ja pohjoisen ja
 eteläisen liikenteen välillä?
 
+Tehtävään kulunut aika: 13h.
+
 ## 1. Aloitus ja tavoite
 
 **Bisnesongelma:** Oulun asema on Pohjois-Suomen rataverkon solmukohta, jossa
@@ -20,11 +22,11 @@ eteläisen pääradan liikenteen. Ongelma on selvittää:
 (<https://rata.digitraffic.fi/api/v1>, Fintraffic, CC BY 4.0). Projektissa
 käytetyt päätepisteet:
 
-| Päätepiste | Käyttö |
-|---|---|
-| `GET https://rata.digitraffic.fi/api/v1/trains/{departureDate}` | Yhden päivän kaikkien junien aikataulut toteumineen |
-| `GET https://rata.digitraffic.fi/api/v1/metadata/stations` | Asemien lyhytkoodit ja nimet |
-| `GET https://rata.digitraffic.fi/api/v1/metadata/detailed-cause-category-codes` | Myöhästymisen syiden koodit ja nimet |
+| Päätepiste                                                                      | Käyttö                                              |
+| ------------------------------------------------------------------------------- | --------------------------------------------------- |
+| `GET https://rata.digitraffic.fi/api/v1/trains/{departureDate}`                 | Yhden päivän kaikkien junien aikataulut toteumineen |
+| `GET https://rata.digitraffic.fi/api/v1/metadata/stations`                      | Asemien lyhytkoodit ja nimet                        |
+| `GET https://rata.digitraffic.fi/api/v1/metadata/detailed-cause-category-codes` | Myöhästymisen syiden koodit ja nimet                |
 
 Tarkastelujakso on 2026-11-01 ... 2026-12-30 (60 valmista päivää).
 
@@ -229,11 +231,11 @@ Gold-taso kokoaa Silver-mallit liiketoimintakysymyksen mukaisiksi tauluiksi:
    Esimerkki tuloksesta (DuckDB-kysely `dev_gold.oulu_weekly_lateness`,
    148 riviä):
 
-   | week_monday | direction | train_group | departures | p50_departure_lateness | p90_departure_lateness |
-   |---|---|---|---|---|---|
-   | 2026-10-26 | north -> south | main | 6 | 3,0 | 12,5 |
-   | 2026-10-26 | south -> north | main | 4 | 1,5 | 4,1 |
-   | ... | | | | | |
+   | week_monday | direction      | train_group | departures | p50_departure_lateness | p90_departure_lateness |
+   | ----------- | -------------- | ----------- | ---------- | ---------------------- | ---------------------- |
+   | 2026-10-26  | north -> south | main        | 6          | 3,0                    | 12,5                   |
+   | 2026-10-26  | south -> north | main        | 4          | 1,5                    | 4,1                    |
+   | ...         |                |             |            |                        |                        |
 
    `oulu_departures` sisältää 1 900 lähtöä Oulusta jakson aikana.
 
@@ -249,7 +251,7 @@ datalähteen sarjoja. Kukin kuva vastaa yhtä projektin bisneskysymystä.
 
 ### Kuva 1: Oulussa kertynyt lisäviive
 
-![Oulussa kertynyt lisäviive](<data/export/Oulussa kertynyt lisäviive.png>)
+![Oulussa kertynyt lisäviive](data/export/viive.png)
 
 Interaktiivinen versio Tableau Publicissa:
 [Oulussa kertynyt lisäviive](https://public.tableau.com/views/OuluDataPlatform/Oulussakertynytlisviive)
@@ -279,7 +281,7 @@ Tulos: viiveen kertyminen Oulussa ei ole satunnaista vaan suuntasidonnaista
 
 ### Kuva 2: Vastasuunnan juna samaan aikaan
 
-![Vastasuunnan juna samaan aikaan](<data/export/Vastasuunnan juna samaan aikaan.png>)
+![Vastasuunnan juna samaan aikaan](data/export/vastasuunta.png)
 
 Interaktiivinen versio Tableau Publicissa:
 [Vastasuunnan juna samaan aikaan](https://public.tableau.com/views/OuluDataPlatform/Vastasuunnanjunasamaanaikaan)
@@ -292,11 +294,11 @@ Y-akseli on `added_3_min`: lähtöjen osuus, joissa Oulussa kertyi
 vähintään 3 minuuttia lisäviivettä (`added_at_oulu >= 3`).
 
 | Lähtösuunta | Vastasuunnan juna | Lähtöjä | Lisäviive ≥ 3 min |
-|---|---|---|---|
-| Pohjoiseen | myöhässä | 36 | **81 %** |
-| Pohjoiseen | ajallaan | 102 | 42 % |
-| Etelään | myöhässä | 45 | **42 %** |
-| Etelään | ajallaan | 68 | 19 % |
+| ----------- | ----------------- | ------- | ----------------- |
+| Pohjoiseen  | myöhässä          | 36      | **81 %**          |
+| Pohjoiseen  | ajallaan          | 102     | 42 %              |
+| Etelään     | myöhässä          | 45      | **42 %**          |
+| Etelään     | ajallaan          | 68      | 19 %              |
 
 Kun vastasuunnan juna oli myöhässä, omaan lähtöön kertyi selvästi useammin
 lisäviivettä — pohjoisessa 81 % vs. 42 % (n. 1,9-kertainen) ja etelässä
@@ -304,7 +306,7 @@ lisäviivettä — pohjoisessa 81 % vs. 42 % (n. 1,9-kertainen) ja etelässä
 
 ### Kuva 3: Vertailu: junat 2–3 h aiemmin
 
-![Vertailu: junat 2–3 h aiemmin](<data/export/Vertailu_ junat 2–3 h aiemmin.png>)
+![Vertailu: junat 2–3 h aiemmin](data/export/vertailu.png)
 
 Interaktiivinen versio Tableau Publicissa:
 [Vertailu: junat 2–3 h aiemmin](https://public.tableau.com/app/profile/eveliina.vesala/viz/OuluDataPlatform/Vertailujunat23haiemmin)
@@ -316,11 +318,11 @@ esimerkiksi vuorokaudenaikojen takia, samanlainen ero pitäisi näkyä
 myös tässä vertailussa.
 
 | Lähtösuunta | Juna 2–3 h aiemmin | Lähtöjä | Lisäviive ≥ 3 min |
-|---|---|---|---|
-| Pohjoiseen | myöhässä | 41 | 61 % |
-| Pohjoiseen | ajallaan | 33 | 36 % |
-| Etelään | myöhässä | 3 | 0 % |
-| Etelään | ajallaan | 16 | 50 % |
+| ----------- | ------------------ | ------- | ----------------- |
+| Pohjoiseen  | myöhässä           | 41      | 61 %              |
+| Pohjoiseen  | ajallaan           | 33      | 36 %              |
+| Etelään     | myöhässä           | 3       | 0 %               |
+| Etelään     | ajallaan           | 16      | 50 %              |
 
 Placebo-ero on selvästi heikompi ja epäjohdonmukaisempi kuin kuvassa 2:
 pohjoisessa ero kaventuu (61 % vs. 36 %) ja etelässä suunta jopa kääntyy
@@ -328,7 +330,7 @@ pohjoisessa ero kaventuu (61 % vs. 36 %) ja etelässä suunta jopa kääntyy
 Tämä tukee tulkintaa, että kuvan 2 yhteys ei ole pelkkä ajankohdan
 sattuma, mutta ei todista sitä, koska placeboero ei häviä kokonaan ja
 ryhmät ovat pieniä. Yhteenvetona: viiveen leviäminen vastasuunnan junasta
-on *todennäköinen mutta ei osoitettu* mekanismi — vrt. Rajoitteet-osio.
+on _todennäköinen mutta ei osoitettu_ mekanismi — vrt. Rajoitteet-osio.
 
 ## Ajo
 
