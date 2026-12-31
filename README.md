@@ -1,0 +1,1 @@
+# KAMK:in Data Platform kurssit ratkaisut
