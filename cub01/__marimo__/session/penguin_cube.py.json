@@ -1,0 +1,243 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": "e2a24da9cc4ca0dc69b6e0a08bec57f2"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "e98ae949184bc7f95cd33ad451e9b75c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "51957cad17d0abea28fd6184c26c7004",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"olap-cube-of-penguins\">OLAP Cube of Penguins</h1></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "524ee568a7866f4e99c3f5e7458e8b9a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>&lt;_duckdb.DuckDBPyConnection object at 0x720b5878b440&gt;</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "c0ce21eb6b9651a7618f165226b7c5d4",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='bkHC-0' random-id='eb1ccf49-fae7-f87c-601f-e3177520dda3'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Torgersen&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;female&#92;&quot;,&#92;&quot;body_mass_g&#92;&quot;:3730},{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Torgersen&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;female&#92;&quot;,&#92;&quot;body_mass_g&#92;&quot;:3200},{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Biscoe&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;male&#92;&quot;,&#92;&quot;body_mass_g&#92;&quot;:3850},{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Dream&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;female&#92;&quot;,&#92;&quot;body_mass_g&#92;&quot;:3150},{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Dream&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;male&#92;&quot;,&#92;&quot;body_mass_g&#92;&quot;:3700},{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Dream&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;female&#92;&quot;,&#92;&quot;body_mass_g&#92;&quot;:3050},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Dream&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;male&#92;&quot;,&#92;&quot;body_mass_g&#92;&quot;:3800},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Dream&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;female&#92;&quot;,&#92;&quot;body_mass_g&#92;&quot;:3150},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Torgersen&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;male&#92;&quot;,&#92;&quot;body_mass_g&#92;&quot;:3700},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Torgersen&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;female&#92;&quot;,&#92;&quot;body_mass_g&#92;&quot;:3050}&#93;&quot;' data-total-rows='16' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;species&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;island&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;sex&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;body_mass_g&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "5d7598f69277ab9f3395d8298a86ea49",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='lEQa-0' random-id='2af40de2-0501-1ac9-3125-fab773b1f4c8'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;species&#92;&quot;:null,&#92;&quot;island&#92;&quot;:null,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:16},{&#92;&quot;species&#92;&quot;:&#92;&quot;Gentoo&#92;&quot;,&#92;&quot;island&#92;&quot;:null,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:4},{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:null,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:6},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:null,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:6},{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Torgersen&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:2},{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Biscoe&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:1},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Torgersen&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:2},{&#92;&quot;species&#92;&quot;:&#92;&quot;Gentoo&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Biscoe&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:2},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Dream&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:2},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Biscoe&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:2}&#93;&quot;' data-total-rows='43' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;species&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;island&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;sex&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;penguins&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "e6802c2c5e9c3f35581b7516d5b4e6c8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='PKri-0' random-id='4cc5c3e7-ff88-71a4-c6bd-31efbf712e56'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "25b7663a9be84a87ddb9ac37b1548ad9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Xref-0' random-id='89d194f4-9b8f-fcff-3f8c-ed141478afd9'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "86043a26573180c1d83b35cf11f6bd5a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='SFPL-0' random-id='6c1725ba-a956-280d-05a5-cb8ee55e993e'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "537b00f3117ca2fa656aff9bd7cf6a6e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='BYtC-0' random-id='0fc9831d-0db4-23ff-a8df-0bf9f0199032'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "5c00beb990c02c309d397d2e8806d468",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='RGSE-0' random-id='8cdc2695-6e77-c408-bb34-a24b190e572a'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "8acdf70abfa78fb1b29e75461d54179a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Kclp-0' random-id='c3f61b98-154f-2e60-db71-08a5498a29d1'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "619909114256c25de700181235234b56",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='emfo-0' random-id='61cd58c8-32b7-e3eb-c5fa-6d3bd9e63178'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": "a3d4a218a4c4edd08f02b4d485bcded9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Hstk-0' random-id='83d4b737-5c9a-168a-72fb-8029e2916bfe'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "7546b32f04a43602b76da05b6b14c2ad",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='nWHF-0' random-id='75e38e62-3e55-263f-cc72-22c746d56d05'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;species&#92;&quot;:null,&#92;&quot;island&#92;&quot;:null,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:16},{&#92;&quot;species&#92;&quot;:null,&#92;&quot;island&#92;&quot;:null,&#92;&quot;sex&#92;&quot;:&#92;&quot;male&#92;&quot;,&#92;&quot;penguins&#92;&quot;:7},{&#92;&quot;species&#92;&quot;:null,&#92;&quot;island&#92;&quot;:null,&#92;&quot;sex&#92;&quot;:&#92;&quot;female&#92;&quot;,&#92;&quot;penguins&#92;&quot;:9},{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:null,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:6},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:null,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:6},{&#92;&quot;species&#92;&quot;:&#92;&quot;Gentoo&#92;&quot;,&#92;&quot;island&#92;&quot;:null,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:4},{&#92;&quot;species&#92;&quot;:null,&#92;&quot;island&#92;&quot;:&#92;&quot;Torgersen&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:4},{&#92;&quot;species&#92;&quot;:null,&#92;&quot;island&#92;&quot;:&#92;&quot;Dream&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:7},{&#92;&quot;species&#92;&quot;:null,&#92;&quot;island&#92;&quot;:&#92;&quot;Biscoe&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:5},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Dream&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguins&#92;&quot;:2}&#93;&quot;' data-total-rows='43' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;species&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;island&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;sex&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;penguins&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": "481ce4c88ef95947514dc99d8b435316",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='iLit-0' random-id='21556867-92ce-4013-62f8-e4c6ecc8bb7d'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;diff&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;species&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;island&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;sex&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;penguins&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "AdIx",
+      "code_hash": "a6e57573c94faa516f6638c9f8bc3abd",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='AdIx-0' random-id='6b2ae9fc-97c4-173c-22bb-1bdd4d739fac'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;species&#92;&quot;:null,&#92;&quot;island&#92;&quot;:null,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguin_count&#92;&quot;:16,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;61380&#92;&quot;,&#92;&quot;avg_mass_g&#92;&quot;:3836.3},{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:null,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguin_count&#92;&quot;:6,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;20680&#92;&quot;,&#92;&quot;avg_mass_g&#92;&quot;:3446.7},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:null,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguin_count&#92;&quot;:6,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;20550&#92;&quot;,&#92;&quot;avg_mass_g&#92;&quot;:3425.0},{&#92;&quot;species&#92;&quot;:&#92;&quot;Gentoo&#92;&quot;,&#92;&quot;island&#92;&quot;:null,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguin_count&#92;&quot;:4,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;20150&#92;&quot;,&#92;&quot;avg_mass_g&#92;&quot;:5037.5},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Torgersen&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguin_count&#92;&quot;:2,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;6750&#92;&quot;,&#92;&quot;avg_mass_g&#92;&quot;:3375.0},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Biscoe&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguin_count&#92;&quot;:2,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;6850&#92;&quot;,&#92;&quot;avg_mass_g&#92;&quot;:3425.0},{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Dream&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguin_count&#92;&quot;:3,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;9900&#92;&quot;,&#92;&quot;avg_mass_g&#92;&quot;:3300.0},{&#92;&quot;species&#92;&quot;:&#92;&quot;Gentoo&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Biscoe&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguin_count&#92;&quot;:2,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;10050&#92;&quot;,&#92;&quot;avg_mass_g&#92;&quot;:5025.0},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Dream&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguin_count&#92;&quot;:2,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;6950&#92;&quot;,&#92;&quot;avg_mass_g&#92;&quot;:3475.0},{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Biscoe&#92;&quot;,&#92;&quot;sex&#92;&quot;:null,&#92;&quot;penguin_count&#92;&quot;:1,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;3850&#92;&quot;,&#92;&quot;avg_mass_g&#92;&quot;:3850.0}&#93;&quot;' data-total-rows='43' data-total-columns='6' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;species&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;island&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;sex&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;penguin_count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;total_mass_g&quot;,&#91;&quot;number&quot;,&quot;decimal&#91;38,0&#93;&quot;&#93;&#93;,&#91;&quot;avg_mass_g&quot;,&#91;&quot;number&quot;,&quot;f64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "NBGY",
+      "code_hash": "ef68cc2d6e613acc3bcd8c0a49cb4353",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><marimo-ui-element object-id='NBGY-6' random-id='599d430a-7f78-0b41-8951-bf1ee0a617cb'><marimo-dict data-initial-value='{&quot;species&quot;:&#91;&quot;Any&quot;&#93;,&quot;island&quot;:&#91;&quot;Any&quot;&#93;,&quot;sex&quot;:&#91;&quot;Any&quot;&#93;}' data-label='null' data-element-ids='{&quot;NBGY-3&quot;:&quot;species&quot;,&quot;NBGY-4&quot;:&quot;island&quot;,&quot;NBGY-5&quot;:&quot;sex&quot;}'><marimo-json-output data-json-data='{&quot;species&quot;:&quot;text/html:&#92;u003cmarimo-ui-element object-id=&#x27;NBGY-3&#x27; random-id=&#x27;b268a49e-e84c-2fec-71b0-0efbdf70e0ea&#x27;&#92;u003e&#92;u003cmarimo-multiselect data-initial-value=&#x27;&amp;#91;&amp;quot;Any&amp;quot;&amp;#93;&#x27; data-label=&#x27;&amp;quot;&amp;#92;u003cspan class=&amp;#92;&amp;quot;markdown prose dark:prose-invert contents&amp;#92;&amp;quot;&amp;#92;u003e&amp;#92;u003cspan class=&amp;#92;&amp;quot;paragraph&amp;#92;&amp;quot;&amp;#92;u003especies&amp;#92;u003c/span&amp;#92;u003e&amp;#92;u003c/span&amp;#92;u003e&amp;quot;&#x27; data-options=&#x27;&amp;#91;&amp;quot;Adelie&amp;quot;,&amp;quot;Any&amp;quot;,&amp;quot;Chinstrap&amp;quot;,&amp;quot;Gentoo&amp;quot;&amp;#93;&#x27; data-full-width=&#x27;false&#x27; data-disabled=&#x27;false&#x27;&#92;u003e&#92;u003c/marimo-multiselect&#92;u003e&#92;u003c/marimo-ui-element&#92;u003e&quot;,&quot;island&quot;:&quot;text/html:&#92;u003cmarimo-ui-element object-id=&#x27;NBGY-4&#x27; random-id=&#x27;423968f4-c7cb-5060-9254-ed70d0093b41&#x27;&#92;u003e&#92;u003cmarimo-multiselect data-initial-value=&#x27;&amp;#91;&amp;quot;Any&amp;quot;&amp;#93;&#x27; data-label=&#x27;&amp;quot;&amp;#92;u003cspan class=&amp;#92;&amp;quot;markdown prose dark:prose-invert contents&amp;#92;&amp;quot;&amp;#92;u003e&amp;#92;u003cspan class=&amp;#92;&amp;quot;paragraph&amp;#92;&amp;quot;&amp;#92;u003eisland&amp;#92;u003c/span&amp;#92;u003e&amp;#92;u003c/span&amp;#92;u003e&amp;quot;&#x27; data-options=&#x27;&amp;#91;&amp;quot;Any&amp;quot;,&amp;quot;Biscoe&amp;quot;,&amp;quot;Dream&amp;quot;,&amp;quot;Torgersen&amp;quot;&amp;#93;&#x27; data-full-width=&#x27;false&#x27; data-disabled=&#x27;false&#x27;&#92;u003e&#92;u003c/marimo-multiselect&#92;u003e&#92;u003c/marimo-ui-element&#92;u003e&quot;,&quot;sex&quot;:&quot;text/html:&#92;u003cmarimo-ui-element object-id=&#x27;NBGY-5&#x27; random-id=&#x27;b63ce1bd-5927-4574-8673-f3c4a5dabbce&#x27;&#92;u003e&#92;u003cmarimo-multiselect data-initial-value=&#x27;&amp;#91;&amp;quot;Any&amp;quot;&amp;#93;&#x27; data-label=&#x27;&amp;quot;&amp;#92;u003cspan class=&amp;#92;&amp;quot;markdown prose dark:prose-invert contents&amp;#92;&amp;quot;&amp;#92;u003e&amp;#92;u003cspan class=&amp;#92;&amp;quot;paragraph&amp;#92;&amp;quot;&amp;#92;u003esex&amp;#92;u003c/span&amp;#92;u003e&amp;#92;u003c/span&amp;#92;u003e&amp;quot;&#x27; data-options=&#x27;&amp;#91;&amp;quot;Any&amp;quot;,&amp;quot;female&amp;quot;,&amp;quot;male&amp;quot;&amp;#93;&#x27; data-full-width=&#x27;false&#x27; data-disabled=&#x27;false&#x27;&#92;u003e&#92;u003c/marimo-multiselect&#92;u003e&#92;u003c/marimo-ui-element&#92;u003e&quot;}' data-value-types='&quot;python&quot;' data-name='&quot;dictionary&quot;'></marimo-json-output></marimo-dict></marimo-ui-element><marimo-ui-element object-id='NBGY-7' random-id='4e21df25-c685-aebf-e320-d989ba6fb403'><marimo-multiselect data-initial-value='&#91;&quot;penguin_count&quot;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003emeasures&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;penguin_count&quot;,&quot;total_mass_g&quot;,&quot;avg_mass_g&quot;&#93;' data-full-width='false' data-disabled='false'></marimo-multiselect></marimo-ui-element></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "uAEm",
+      "code_hash": "6a42297eedc6831477ce920f22dd32e2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='uAEm-0' random-id='6a03f57b-61d9-d6be-c17b-d582f76675d5'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;species&#92;&quot;:&#92;&quot;Any&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Any&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;Any&#92;&quot;,&#92;&quot;penguin_count&#92;&quot;:16,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;61380&#92;&quot;},{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Any&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;Any&#92;&quot;,&#92;&quot;penguin_count&#92;&quot;:6,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;20680&#92;&quot;},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Any&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;Any&#92;&quot;,&#92;&quot;penguin_count&#92;&quot;:6,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;20550&#92;&quot;},{&#92;&quot;species&#92;&quot;:&#92;&quot;Gentoo&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Any&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;Any&#92;&quot;,&#92;&quot;penguin_count&#92;&quot;:4,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;20150&#92;&quot;},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Torgersen&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;Any&#92;&quot;,&#92;&quot;penguin_count&#92;&quot;:2,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;6750&#92;&quot;},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Biscoe&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;Any&#92;&quot;,&#92;&quot;penguin_count&#92;&quot;:2,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;6850&#92;&quot;},{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Dream&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;Any&#92;&quot;,&#92;&quot;penguin_count&#92;&quot;:3,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;9900&#92;&quot;},{&#92;&quot;species&#92;&quot;:&#92;&quot;Gentoo&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Biscoe&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;Any&#92;&quot;,&#92;&quot;penguin_count&#92;&quot;:2,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;10050&#92;&quot;},{&#92;&quot;species&#92;&quot;:&#92;&quot;Chinstrap&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Dream&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;Any&#92;&quot;,&#92;&quot;penguin_count&#92;&quot;:2,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;6950&#92;&quot;},{&#92;&quot;species&#92;&quot;:&#92;&quot;Adelie&#92;&quot;,&#92;&quot;island&#92;&quot;:&#92;&quot;Biscoe&#92;&quot;,&#92;&quot;sex&#92;&quot;:&#92;&quot;Any&#92;&quot;,&#92;&quot;penguin_count&#92;&quot;:1,&#92;&quot;total_mass_g&#92;&quot;:&#92;&quot;3850&#92;&quot;}&#93;&quot;' data-total-rows='43' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;species&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;island&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;sex&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;penguin_count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;total_mass_g&quot;,&#91;&quot;number&quot;,&quot;decimal&#91;38,0&#93;&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
