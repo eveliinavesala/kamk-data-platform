@@ -1,0 +1,210 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": "7ecf4448cd697a7928f673cc97b3f04e"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "d84f197bff30c0524334266b48434a68",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"kim01-kimball-harjoitus\">KIM01: Kimball harjoitus</h1></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "b257641bcdf9c68c7e50ad72a9dc3917",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='vblA-0' random-id='cdf99963-e900-f62c-29a2-0a5a8911dcdf'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;library_version&#92;&quot;:&#92;&quot;v2.0.1&#92;&quot;,&#92;&quot;source_id&#92;&quot;:&#92;&quot;8d78114e90&#92;&quot;,&#92;&quot;codename&#92;&quot;:&#92;&quot;Cyanoptera&#92;&quot;}&#93;&quot;' data-total-rows='1' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;library_version&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;source_id&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;codename&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "f80b71e93aa35875e43f61c9e886ea00",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='bkHC-0' random-id='77b9c691-b81e-5002-35f2-681a4276ffad'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "e50731dd1a97e7e545be5d1b08898f0e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='lEQa-0' random-id='11892519-7402-ce54-2bb9-93765c87a2a9'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "9693604b327ade09e1e79d577ff6780a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='PKri-0' random-id='5300ded8-53a4-bda9-9c59-cbde0a5f7f81'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "fd2e6d52fbdaf9ade98ff24f3654c0fb",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Xref-0' random-id='cfe711b9-2fce-af66-15b0-3adbc8709fab'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "6a06eb82264fd611d27afd241fc7f3d0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='SFPL-0' random-id='11d66a5e-8a6a-c372-3610-2e97a722376c'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "66b407f0038fbe0f5ff8436888160b2d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='BYtC-0' random-id='9861f2e9-cb2b-f7db-3c27-e39dd1b085db'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "cc5c67859d9e4132f5c7ecfb0518d5be",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='RGSE-0' random-id='0a905a0f-587d-9d1f-fda0-71a23354ff80'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "96208343e858f904b80d31ed1c304887",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Kclp-0' random-id='52e0fba0-5dc3-e121-937a-12e499e85f88'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "08de129eddbc89eb8428ba65b844383b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='emfo-0' random-id='30622c7d-92a4-b1de-4206-779b07a2a804'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": "aa7126ca859fde44689427f2f0a13946",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Hstk-0' random-id='f8cb3ffa-cda8-4be3-335f-44d186f1b502'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;Count&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "051ddf7d384478a7526f8ce435929293",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='nWHF-0' random-id='9d9a9496-798b-fa26-9244-aeb084a095d5'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;&#93;&quot;' data-total-rows='0' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;date_key&quot;,&#91;&quot;date&quot;,&quot;date&quot;&#93;&#93;,&#91;&quot;user_id&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;recipe_id&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;group_id&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;n&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": "818a4406df42d17e89943bbab758c68c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='iLit-0' random-id='6b456ae4-ebcf-43c5-f160-e8dd700e1b7e'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;mealie_user&#92;&quot;:&#92;&quot;nine&#92;&quot;,&#92;&quot;planned_meals&#92;&quot;:&#92;&quot;97&#92;&quot;},{&#92;&quot;mealie_user&#92;&quot;:&#92;&quot;five&#92;&quot;,&#92;&quot;planned_meals&#92;&quot;:&#92;&quot;95&#92;&quot;},{&#92;&quot;mealie_user&#92;&quot;:&#92;&quot;eight&#92;&quot;,&#92;&quot;planned_meals&#92;&quot;:&#92;&quot;93&#92;&quot;},{&#92;&quot;mealie_user&#92;&quot;:&#92;&quot;ten&#92;&quot;,&#92;&quot;planned_meals&#92;&quot;:&#92;&quot;91&#92;&quot;},{&#92;&quot;mealie_user&#92;&quot;:&#92;&quot;three&#92;&quot;,&#92;&quot;planned_meals&#92;&quot;:&#92;&quot;91&#92;&quot;},{&#92;&quot;mealie_user&#92;&quot;:&#92;&quot;four&#92;&quot;,&#92;&quot;planned_meals&#92;&quot;:&#92;&quot;89&#92;&quot;},{&#92;&quot;mealie_user&#92;&quot;:&#92;&quot;seven&#92;&quot;,&#92;&quot;planned_meals&#92;&quot;:&#92;&quot;89&#92;&quot;},{&#92;&quot;mealie_user&#92;&quot;:&#92;&quot;six&#92;&quot;,&#92;&quot;planned_meals&#92;&quot;:&#92;&quot;89&#92;&quot;},{&#92;&quot;mealie_user&#92;&quot;:&#92;&quot;two&#92;&quot;,&#92;&quot;planned_meals&#92;&quot;:&#92;&quot;88&#92;&quot;},{&#92;&quot;mealie_user&#92;&quot;:&#92;&quot;one&#92;&quot;,&#92;&quot;planned_meals&#92;&quot;:&#92;&quot;88&#92;&quot;}&#93;&quot;' data-total-rows='10' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;mealie_user&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;planned_meals&quot;,&#91;&quot;number&quot;,&quot;decimal&#91;38,0&#93;&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": "1946ab13b04cc39e24a9c867f749cdcb",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='ZHCJ-0' random-id='47b9f1bd-5768-db6b-bf65-a908f9e4b36a'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;date_key&#92;&quot;:&#92;&quot;2026-09-21&#92;&quot;,&#92;&quot;recipe_id&#92;&quot;:&#92;&quot;ab2a2b9c-1545-4ac6-8a85-df093da2ee40&#92;&quot;,&#92;&quot;user_id&#92;&quot;:&#92;&quot;4e64bf20-c4fa-4b7d-90fb-afcee429ee2a&#92;&quot;,&#92;&quot;group_id&#92;&quot;:&#92;&quot;04c3a500-1826-45ed-9812-9af7d32652c0&#92;&quot;,&#92;&quot;prep_time_seconds&#92;&quot;:1500,&#92;&quot;perform_time_seconds&#92;&quot;:2700,&#92;&quot;total_time_seconds&#92;&quot;:4200,&#92;&quot;planned_meal_count&#92;&quot;:1},{&#92;&quot;date_key&#92;&quot;:&#92;&quot;2026-09-21&#92;&quot;,&#92;&quot;recipe_id&#92;&quot;:&#92;&quot;f6420b7a-9565-4c28-a4f7-9e9a0791686f&#92;&quot;,&#92;&quot;user_id&#92;&quot;:&#92;&quot;c893b7ed-04db-4c5d-8b2e-95bebc694338&#92;&quot;,&#92;&quot;group_id&#92;&quot;:&#92;&quot;04c3a500-1826-45ed-9812-9af7d32652c0&#92;&quot;,&#92;&quot;prep_time_seconds&#92;&quot;:900,&#92;&quot;perform_time_seconds&#92;&quot;:2100,&#92;&quot;total_time_seconds&#92;&quot;:3000,&#92;&quot;planned_meal_count&#92;&quot;:1},{&#92;&quot;date_key&#92;&quot;:&#92;&quot;2026-09-21&#92;&quot;,&#92;&quot;recipe_id&#92;&quot;:&#92;&quot;6b78d9c8-08ba-4140-8798-e6c9f7debb5b&#92;&quot;,&#92;&quot;user_id&#92;&quot;:&#92;&quot;dec9ef1a-7d05-49a7-86f9-4808a1a2d3d8&#92;&quot;,&#92;&quot;group_id&#92;&quot;:&#92;&quot;04c3a500-1826-45ed-9812-9af7d32652c0&#92;&quot;,&#92;&quot;prep_time_seconds&#92;&quot;:900,&#92;&quot;perform_time_seconds&#92;&quot;:300,&#92;&quot;total_time_seconds&#92;&quot;:1200,&#92;&quot;planned_meal_count&#92;&quot;:1},{&#92;&quot;date_key&#92;&quot;:&#92;&quot;2026-09-21&#92;&quot;,&#92;&quot;recipe_id&#92;&quot;:&#92;&quot;d49c975e-81c8-4d0f-9274-1143e331cedb&#92;&quot;,&#92;&quot;user_id&#92;&quot;:&#92;&quot;2907c3d7-4977-4546-ada1-b19f77b22af0&#92;&quot;,&#92;&quot;group_id&#92;&quot;:&#92;&quot;04c3a500-1826-45ed-9812-9af7d32652c0&#92;&quot;,&#92;&quot;prep_time_seconds&#92;&quot;:900,&#92;&quot;perform_time_seconds&#92;&quot;:900,&#92;&quot;total_time_seconds&#92;&quot;:1800,&#92;&quot;planned_meal_count&#92;&quot;:1},{&#92;&quot;date_key&#92;&quot;:&#92;&quot;2026-09-21&#92;&quot;,&#92;&quot;recipe_id&#92;&quot;:&#92;&quot;68454210-3d95-412a-8cfa-8ff9e1447cb9&#92;&quot;,&#92;&quot;user_id&#92;&quot;:&#92;&quot;52058244-fabf-4dd9-908d-ec36f4d9ad56&#92;&quot;,&#92;&quot;group_id&#92;&quot;:&#92;&quot;04c3a500-1826-45ed-9812-9af7d32652c0&#92;&quot;,&#92;&quot;prep_time_seconds&#92;&quot;:900,&#92;&quot;perform_time_seconds&#92;&quot;:2400,&#92;&quot;total_time_seconds&#92;&quot;:3300,&#92;&quot;planned_meal_count&#92;&quot;:1},{&#92;&quot;date_key&#92;&quot;:&#92;&quot;2026-09-21&#92;&quot;,&#92;&quot;recipe_id&#92;&quot;:&#92;&quot;3bfcc480-2565-4742-82e6-c7a83c6ee4b8&#92;&quot;,&#92;&quot;user_id&#92;&quot;:&#92;&quot;031dc52a-84cc-4cfc-a7a8-eb5741bb0bd4&#92;&quot;,&#92;&quot;group_id&#92;&quot;:&#92;&quot;04c3a500-1826-45ed-9812-9af7d32652c0&#92;&quot;,&#92;&quot;prep_time_seconds&#92;&quot;:900,&#92;&quot;perform_time_seconds&#92;&quot;:600,&#92;&quot;total_time_seconds&#92;&quot;:1500,&#92;&quot;planned_meal_count&#92;&quot;:1},{&#92;&quot;date_key&#92;&quot;:&#92;&quot;2026-09-21&#92;&quot;,&#92;&quot;recipe_id&#92;&quot;:&#92;&quot;7d7e10a0-fe12-447a-88d7-022f7a7fb855&#92;&quot;,&#92;&quot;user_id&#92;&quot;:&#92;&quot;04a0bc60-abb5-4296-b528-580d72e568ea&#92;&quot;,&#92;&quot;group_id&#92;&quot;:&#92;&quot;04c3a500-1826-45ed-9812-9af7d32652c0&#92;&quot;,&#92;&quot;prep_time_seconds&#92;&quot;:1800,&#92;&quot;perform_time_seconds&#92;&quot;:3000,&#92;&quot;total_time_seconds&#92;&quot;:4800,&#92;&quot;planned_meal_count&#92;&quot;:1},{&#92;&quot;date_key&#92;&quot;:&#92;&quot;2026-09-21&#92;&quot;,&#92;&quot;recipe_id&#92;&quot;:&#92;&quot;c1ab823d-f15b-43a3-a612-13808288ece0&#92;&quot;,&#92;&quot;user_id&#92;&quot;:&#92;&quot;f15531af-3059-452a-b02a-0ce07c0d18e5&#92;&quot;,&#92;&quot;group_id&#92;&quot;:&#92;&quot;04c3a500-1826-45ed-9812-9af7d32652c0&#92;&quot;,&#92;&quot;prep_time_seconds&#92;&quot;:900,&#92;&quot;perform_time_seconds&#92;&quot;:2400,&#92;&quot;total_time_seconds&#92;&quot;:3300,&#92;&quot;planned_meal_count&#92;&quot;:1},{&#92;&quot;date_key&#92;&quot;:&#92;&quot;2026-09-21&#92;&quot;,&#92;&quot;recipe_id&#92;&quot;:&#92;&quot;c1ab823d-f15b-43a3-a612-13808288ece0&#92;&quot;,&#92;&quot;user_id&#92;&quot;:&#92;&quot;ed45d08f-4625-4150-b269-61e0256d21fd&#92;&quot;,&#92;&quot;group_id&#92;&quot;:&#92;&quot;04c3a500-1826-45ed-9812-9af7d32652c0&#92;&quot;,&#92;&quot;prep_time_seconds&#92;&quot;:900,&#92;&quot;perform_time_seconds&#92;&quot;:2400,&#92;&quot;total_time_seconds&#92;&quot;:3300,&#92;&quot;planned_meal_count&#92;&quot;:1},{&#92;&quot;date_key&#92;&quot;:&#92;&quot;2026-09-22&#92;&quot;,&#92;&quot;recipe_id&#92;&quot;:&#92;&quot;3bfcc480-2565-4742-82e6-c7a83c6ee4b8&#92;&quot;,&#92;&quot;user_id&#92;&quot;:&#92;&quot;4e64bf20-c4fa-4b7d-90fb-afcee429ee2a&#92;&quot;,&#92;&quot;group_id&#92;&quot;:&#92;&quot;04c3a500-1826-45ed-9812-9af7d32652c0&#92;&quot;,&#92;&quot;prep_time_seconds&#92;&quot;:900,&#92;&quot;perform_time_seconds&#92;&quot;:600,&#92;&quot;total_time_seconds&#92;&quot;:1500,&#92;&quot;planned_meal_count&#92;&quot;:1}&#93;&quot;' data-total-rows='910' data-total-columns='8' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;date_key&quot;,&#91;&quot;date&quot;,&quot;date&quot;&#93;&#93;,&#91;&quot;recipe_id&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;user_id&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;group_id&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;prep_time_seconds&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;perform_time_seconds&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;total_time_seconds&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;planned_meal_count&quot;,&#91;&quot;integer&quot;,&quot;i32&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
