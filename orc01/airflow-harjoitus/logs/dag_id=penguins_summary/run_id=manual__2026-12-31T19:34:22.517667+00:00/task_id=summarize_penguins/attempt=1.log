@@ -1,0 +1,15 @@
+{"timestamp":"2026-12-31T19:34:24.345199Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":209}
+{"timestamp":"2026-12-31T19:34:24.346416Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/penguins_summary.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-12-31T19:34:24.400936Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-12-31T19:34:24.401337Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-12-31T19:34:24.401408Z","level":"info","event":"Current task name:summarize_penguins","logger":"task.stdout"}
+{"timestamp":"2026-12-31T19:34:24.401460Z","level":"info","event":"Dag name:penguins_summary","logger":"task.stdout"}
+{"timestamp":"2026-12-31T19:34:24.434107Z","level":"info","event":"species","logger":"task.stdout"}
+{"timestamp":"2026-12-31T19:34:24.434326Z","level":"info","event":"Adelie       3.700662","logger":"task.stdout"}
+{"timestamp":"2026-12-31T19:34:24.434368Z","level":"info","event":"Chinstrap    3.733088","logger":"task.stdout"}
+{"timestamp":"2026-12-31T19:34:24.434415Z","level":"info","event":"Gentoo       5.076016","logger":"task.stdout"}
+{"timestamp":"2026-12-31T19:34:24.434464Z","level":"info","event":"Name: body_mass_kg, dtype: float64","logger":"task.stdout"}
+{"timestamp":"2026-12-31T19:34:24.434194Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":229}
+{"timestamp":"2026-12-31T19:34:24.457043Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-12-31T19:34:24.457250Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-12-31T19:34:24.460032Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): summarize_penguins>","logger":"task.stdout"}
