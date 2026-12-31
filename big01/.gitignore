@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/lake/staging/*
+!data/lake/staging/.gitkeep
+data/warehouse/*
+!data/warehouse/.gitkeep
+data/export/*
+!data/export/.gitkeep
+dbt_warehouse/target/
+dbt_warehouse/dbt_packages/
+dbt_warehouse/logs/
+logs/

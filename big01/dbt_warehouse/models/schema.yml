@@ -1,0 +1,42 @@
+version: 2
+models:
+  - name: rata_trains
+    description: Bronze. One row per train per departure date, as delivered by Digitraffic.
+    columns:
+      - name: sk_train
+        data_tests: [unique, not_null]
+  - name: rata_stations
+    description: Bronze. Station metadata.
+  - name: rata_causes
+    description: Bronze. Detailed delay cause codes.
+  - name: train_timetable
+    description: Silver. One row per non-cancelled timetable event.
+    columns:
+      - name: sk_timetable
+        data_tests: [unique, not_null]
+  - name: f_stop
+    description: Silver fact. One row per train visit to a station.
+    columns:
+      - name: sk_stop
+        data_tests: [unique, not_null]
+      - name: train_number
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('d_train')
+                field: train_number
+  - name: d_train
+    description: Silver dimension. One row per train number.
+    columns:
+      - name: train_number
+        data_tests: [unique, not_null]
+  - name: oulu_departures
+    description: >
+      Gold one big table. One row per Oulu departure. other_train tells whether a train from the
+      opposite side (north/south) due 20 min before to 5 min after was 5 min or more late.
+      other_train_placebo does the same for trains due 2-3 h earlier.
+    columns:
+      - name: sk_stop
+        data_tests: [unique, not_null]
+  - name: oulu_weekly_lateness
+    description: Gold. Weekly departure lateness at Oulu by direction and train group. Minutes.
