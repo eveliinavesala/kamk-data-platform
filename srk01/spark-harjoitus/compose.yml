@@ -1,0 +1,16 @@
+services:
+  spark-connect:
+    image: spark:4.1.1-scala2.13-java17-python3-ubuntu
+    container_name: srk01-spark-connect
+    user: root
+    ports:
+      - "15002:15002"
+      - "4040:4040"
+    volumes:
+      - spark-lake:/lake
+      - ./bootstrap.sh:/bootstrap.sh:ro
+    working_dir: /lake
+    command: ["/bin/bash", "/bootstrap.sh"]
+
+volumes:
+  spark-lake:
